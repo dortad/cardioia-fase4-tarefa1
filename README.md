@@ -8,11 +8,11 @@
 
 <br>
 
-# CardioIA — Fase 3: Monitoramento Contínuo – IoT na Saúde
+# CardioIA — Fase 4: Assistente Cardiológico Virtual com Visão Computacional
 
 ## Grupo AI4Success — Turma 2TIAOR
 
-[![CI](https://github.com/dortad/cardioia-fase3-tarefa1/actions/workflows/ci.yml/badge.svg)](https://github.com/dortad/cardioia-fase3-tarefa1/actions/workflows/ci.yml)
+[![CI](https://github.com/dortad/cardioia-fase4-tarefa1/actions/workflows/ci.yml/badge.svg)](https://github.com/dortad/cardioia-fase4-tarefa1/actions/workflows/ci.yml)
 
 ## 👨‍🎓 Integrantes
 
@@ -31,25 +31,20 @@
 
 ## 📜 Descrição
 
-Nesta fase, simulamos um monitor cardíaco vestível. Um ESP32 no Wokwi lê sinais vitais simulados, guarda e trata as leituras no próprio dispositivo, envia os dados para a nuvem via MQTT e mostra tudo em um dashboard com alertas. O caminho completo é: captura → processamento → transmissão → visualização → alerta.
+Nesta fase, o CardioIA passa a analisar imagens médicas com Visão Computacional. O objetivo é preparar um dataset público de imagens, treinar e avaliar redes neurais convolucionais (uma CNN treinada do zero e outra com Transfer Learning) e apresentar a classificação em um protótipo simples.
 
-A Fase 3 continua o trabalho das fases anteriores. Na [Fase 1](document/other/fase1/README.md), reunimos bases numéricas, textuais e visuais de cardiologia, e na [Fase 2](document/other/fase2/README.md) fizemos a extração de sintomas e a classificação de risco de relatos sintéticos. Agora o projeto passa a trabalhar com sinais vitais coletados de forma contínua.
+A Fase 4 continua o trabalho das fases anteriores. Na [Fase 1](document/other/fase1/README.md), reunimos bases numéricas, textuais e visuais de cardiologia; na [Fase 2](document/other/fase2/README.md), fizemos a extração de sintomas e a classificação de risco de relatos sintéticos; e na [Fase 3](document/other/fase3/README.md), simulamos um monitor cardíaco vestível com ESP32, MQTT e dashboard.
 
-Os dados são simulados e o protótipo não foi validado para uso clínico.
+Os dados usados são públicos ou simulados, e o protótipo não foi validado para uso clínico.
 
-As duas partes estão prontas: a [Parte 1 — Edge Computing](src/parte1_edge/README.md) e a [Parte 2 — Fog/Cloud Computing](src/parte2_cloud/README.md). Não fizemos os itens opcionais do "Ir Além".
+**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) e a Parte 2 (classificação com CNN) ainda serão construídas.
 
 ## 🔗 Links rápidos
 
-- [Parte 1 — armazenamento e processamento local](src/parte1_edge/README.md)
-- [Projeto da Parte 1 no Wokwi](https://wokwi.com/projects/478992650362063873)
-- [Relatório da Parte 1](document/relatorio_parte1.md)
-- [Parte 2 — transmissão MQTT e dashboard](src/parte2_cloud/README.md)
-- [Projeto da Parte 2 no Wokwi](https://wokwi.com/projects/479534021698400257), sem as credenciais do broker
-- [Relatório da Parte 2](document/relatorio_parte2.md)
-- [Documento do projeto no formato FIAP](document/ai_project_document_fiap.md)
 - [Enunciado da atividade](document/Enunciado.md)
-- [Repositório da Fase 2](https://github.com/dortad/cardioia-fase2-tarefa1)
+- [Documento do projeto no formato FIAP](document/ai_project_document_fiap.md)
+- [Acervo da Fase 3](document/other/fase3/README.md)
+- [Repositório da Fase 3](https://github.com/dortad/cardioia-fase3-tarefa1)
 
 ## 📁 Estrutura de pastas
 
@@ -61,26 +56,16 @@ A organização segue o [template de repositório da FIAP](https://github.com/ag
 ├── assets/                   imagens usadas na documentação
 ├── config/                   registro de versões e configurações
 ├── document/                 documento do projeto, enunciado e relatórios
-│   └── other/                acervos preservados das fases 1 e 2
+│   └── other/                acervos preservados das fases 1, 2 e 3
 ├── scripts/                  validação automática da entrega
-├── src/
-│   ├── parte1_edge/          ESP32 no Wokwi: sensores e resiliência offline
-│   └── parte2_cloud/         MQTT e dashboard no Node-RED
-├── requirements.txt          dependências Python acumuladas das fases 1 a 3
+├── src/                      notebooks e código da Fase 4
+├── requirements.txt          dependências Python acumuladas das fases anteriores
 └── README.md                 apresentação e instruções da entrega
 ```
 
 ## 🔧 Como executar o código
 
-As instruções de execução estão nos READMEs da [Parte 1](src/parte1_edge/README.md) e da [Parte 2](src/parte2_cloud/README.md).
-
-As Partes 1 e 2 não exigem dependências Python. Para usar os códigos Python das fases anteriores, crie o ambiente com Python 3.12 e instale a lista acumulada:
-
-```powershell
-py -3.12 -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
+As instruções de execução serão adicionadas conforme as partes forem construídas.
 
 A estrutura documental pode ser conferida com Python 3.12, sem instalar dependências:
 
@@ -92,12 +77,8 @@ Essa verificação é executada automaticamente pelo [GitHub Actions](.github/wo
 
 ## 🗃 Histórico de lançamentos
 
-- **1.0.0 — 01/11/2026**
-  - Parte 1 no Wokwi, com filtro de artefatos, buffer circular e sincronização.
-  - Parte 2 com MQTT no HiveMQ Cloud e dashboard no Node-RED.
-  - Relatórios das duas partes e prints do dashboard.
-- **0.1.0 — 25/10/2026**
-  - Estrutura inicial da Fase 3 a partir da entrega da Fase 2, preservada em `document/other/fase2/`.
+- **0.1.0 — 26/11/2026**
+  - Estrutura inicial da Fase 4 a partir da entrega da Fase 3, preservada em `document/other/fase3/`.
 
 ## 📋 Licença e atribuição do template
 

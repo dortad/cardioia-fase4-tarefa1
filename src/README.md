@@ -1,6 +1,8 @@
 # Código-fonte
 
-- `parte1_edge/`: ESP32 no Wokwi com leitura de sensores, armazenamento local e resiliência offline (Edge Computing).
-- `parte2_cloud/`: transmissão MQTT para um broker e dashboard no Node-RED (Fog/Cloud Computing).
+Esta pasta vai receber os notebooks e o código da Fase 4:
 
-As instruções completas estão no README da raiz e nos READMEs de cada parte.
+- Parte 1: pré-processamento e organização das imagens.
+- Parte 2: classificação com CNN (do zero e com Transfer Learning) e protótipo de apresentação.
+
+O código da Fase 3 está preservado em [`document/other/fase3/src/`](../document/other/fase3/src/README.md).

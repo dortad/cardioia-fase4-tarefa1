@@ -1,4 +1,4 @@
-"""Valida os artefatos documentais exigidos pela entrega da Fase 3."""
+"""Valida os artefatos documentais exigidos pela entrega da Fase 4."""
 from __future__ import annotations
 
 import re
@@ -12,11 +12,9 @@ IGNORAR_CAMINHOS = (Path("document/other"),)
 OBRIGATORIOS = (
     "README.md",
     "document/Enunciado.md",
-    "document/image.png",
-    "document/image-1.png",
     "document/ai_project_document_fiap.md",
-    "src/parte1_edge/README.md",
-    "src/parte2_cloud/README.md",
+    "document/mapa_mental.png",
+    "src/README.md",
 )
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)|!\[[^\]]*\]\(([^)]+)\)")
 
