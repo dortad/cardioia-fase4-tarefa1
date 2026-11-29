@@ -37,7 +37,7 @@ A Fase 4 continua o trabalho das fases anteriores. Na [Fase 1](document/other/fa
 
 Os dados usados são públicos ou simulados, e o protótipo não foi validado para uso clínico.
 
-**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) e a Parte 2 (classificação com CNN) ainda serão construídas.
+**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) está concluída: notebook [`src/01_preprocessamento.ipynb`](src/01_preprocessamento.ipynb) e [relatório](document/relatorio_parte1.md). A Parte 2 (classificação com CNN) está em construção.
 
 ## 🔗 Links rápidos
 
