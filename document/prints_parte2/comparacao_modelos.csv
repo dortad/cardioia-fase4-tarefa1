@@ -1,0 +1,8 @@
+,CNN do zero,ResNet50 (Transfer Learning)
+acurácia (teste),0.878,0.838
+F1 macro (teste),0.761,0.645
+recall do infarto (teste),1/4 (25%),0/4 (0%)
+parâmetros totais,6204676,24113284
+parâmetros treinados no fim,6204676,17476100
+épocas,39,65
+tempo de treino (s),41,138
