@@ -1,6 +1,6 @@
 # Código-fonte
 
-Esta pasta vai receber os notebooks e o código da Fase 4:
+Notebooks da Fase 4, executados nesta ordem (cada um gera ou baixa sozinho o que precisa):
 
 - Parte 1: pré-processamento e organização das imagens.
   - [`01_preprocessamento.ipynb`](01_preprocessamento.ipynb): notebook do pipeline (download, recorte, remoção de duplicatas, divisão, conversão, redimensionamento e normalização).

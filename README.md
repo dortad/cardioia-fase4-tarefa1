@@ -37,12 +37,25 @@ A Fase 4 continua o trabalho das fases anteriores. Na [Fase 1](document/other/fa
 
 Os dados usados são públicos ou simulados, e o protótipo não foi validado para uso clínico.
 
-**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) está concluída: notebook [`src/01_preprocessamento.ipynb`](src/01_preprocessamento.ipynb) e [relatório](document/relatorio_parte1.md). A Parte 2 também: [`src/02_classificacao.ipynb`](src/02_classificacao.ipynb) (CNN do zero e ResNet50), [`src/03_prototipo.ipynb`](src/03_prototipo.ipynb) (protótipo) e [relatório](document/relatorio_parte2.md). Os três notebooks foram testados no Google Colab.
+**Estado atual:** concluído. A Parte 1 (pré-processamento) e a Parte 2 (CNN do zero, Transfer Learning com ResNet50 e protótipo) estão prontas e documentadas, e os três notebooks foram testados no Google Colab.
 
 ## 🔗 Links rápidos
 
+**Parte 1: pré-processamento e organização das imagens**
+- [Notebook `01_preprocessamento.ipynb`](src/01_preprocessamento.ipynb) ([abrir no Colab](https://colab.research.google.com/github/dortad/cardioia-fase4-tarefa1/blob/main/src/01_preprocessamento.ipynb))
+- [Relatório da Parte 1](document/relatorio_parte1.md)
+
+**Parte 2: classificação com CNN e protótipo**
+- [Notebook `02_classificacao.ipynb`](src/02_classificacao.ipynb): CNN do zero e ResNet50
+- [Notebook `03_prototipo.ipynb`](src/03_prototipo.ipynb): protótipo interativo ([abrir no Colab](https://colab.research.google.com/github/dortad/cardioia-fase4-tarefa1/blob/main/src/03_prototipo.ipynb))
+- [Prints das métricas e do protótipo](document/prints_parte2/)
+- [Relatório da Parte 2](document/relatorio_parte2.md)
+- [Modelo treinado (Release `modelos-v1`)](https://github.com/dortad/cardioia-fase4-tarefa1/releases/tag/modelos-v1)
+
+**Documentação geral**
 - [Enunciado da atividade](document/Enunciado.md)
 - [Documento do projeto no formato FIAP](document/ai_project_document_fiap.md)
+- [Ambiente de execução e testes no Colab](config/ambiente_fase4.md)
 - [Acervo da Fase 3](document/other/fase3/README.md)
 - [Repositório da Fase 3](https://github.com/dortad/cardioia-fase3-tarefa1)
 
