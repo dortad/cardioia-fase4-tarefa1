@@ -65,7 +65,7 @@ O notebook [`03_prototipo.ipynb`](../src/03_prototipo.ipynb) é uma interface in
 
 O print do erro mostra uma limitação importante: um exame de histórico de infarto classificado como batimento anormal com **100%**. A probabilidade indica a preferência do modelo, não uma certeza diagnóstica; redes neurais costumam ser confiantes demais, inclusive quando erram.
 
-O modelo usado no protótipo está publicado como anexo da Release [`modelos-v1`](https://github.com/dortad/cardioia-fase4-tarefa1/releases/tag/modelos-v1), fora do histórico do git. O notebook o baixa e confere o SHA-256, de modo que roda no Colab com exatamente o modelo destes resultados. Se o download falhar, o notebook retreina o modelo pelo notebook 02, e então os números podem variar um pouco, por causa do não determinismo da GPU.
+O modelo usado no protótipo está publicado como anexo da Release [`modelos-v1`](https://github.com/dortad/cardioia-fase4-tarefa1/releases/tag/modelos-v1), fora do histórico do git. O protótipo baixa **só os pesos** (`cnn_do_zero.weights.h5`), confere o SHA-256 e monta a arquitetura pelo próprio código. Assim, roda no Colab com exatamente o modelo destes resultados, mesmo com outra versão do Keras: o arquivo `.keras` completo, gravado pelo Keras 3.15, não abria na versão mais antiga do Colab. As previsões com os pesos recarregados são idênticas às do modelo original. Se o download falhar, o notebook retreina o modelo pelo notebook 02, e então os números podem variar um pouco, por causa do não determinismo da GPU.
 
 ## 7. Limitações e próximos passos
 

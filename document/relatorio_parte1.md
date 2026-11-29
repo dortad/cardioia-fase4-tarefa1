@@ -51,6 +51,8 @@ Basta rodar o notebook de cima a baixo ("Run All"): ele baixa, confere, processa
 
 Ambiente da execução registrada: Python 3.12.3, TensorFlow 2.21.0, Keras 3.15.1, NumPy 2.5.5, Pillow 13.0.0, scikit-learn 1.9.1 e pandas 3.1.1, em WSL2 com GPU. O notebook também detecta e roda no Google Colab.
 
+**Reprodutibilidade conferida no Google Colab (29/11/2026):** executado do zero numa sessão nova do Colab (GPU L4), direto do repositório, o notebook baixou e conferiu o dataset e produziu **resultados idênticos** aos da execução local: as mesmas 491 imagens únicas, a mesma divisão (343 / 74 / 74, com o infarto em 21 / 5 / 4) e as mesmas estatísticas da normalização (média 239,086 → 0,938). O pipeline é, portanto, reprodutível em outro ambiente, com outra máquina e outras versões de bibliotecas.
+
 ## Referências
 
 - KHAN, A. H.; HUSSAIN, M. *ECG Images dataset of Cardiac Patients*. Mendeley Data, v2, 2021. DOI 10.17632/gwbz3fsgp8.2.
