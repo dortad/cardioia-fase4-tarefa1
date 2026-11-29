@@ -72,7 +72,7 @@ A organização segue o [template de repositório da FIAP](https://github.com/ag
 │   └── other/                acervos preservados das fases 1, 2 e 3
 ├── scripts/                  validação automática da entrega
 ├── src/                      notebooks e código da Fase 4
-├── requirements.txt          dependências Python acumuladas das fases anteriores (a Fase 4 usa config/requirements-fase4.txt)
+├── requirements.txt          dependências Python acumuladas das Fases 1 a 4
 └── README.md                 apresentação e instruções da entrega
 ```
 

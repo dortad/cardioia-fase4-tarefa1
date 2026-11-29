@@ -1,16 +1,26 @@
-# CardioIA — dependências Python acumuladas das Fases 1, 2 e 3
+# CardioIA — dependências Python acumuladas das Fases 1, 2, 3 e 4
+#
+# Fase 4 (notebooks em src/): TensorFlow/Keras, scikit-learn, Pillow, pandas,
+# matplotlib e ipywidgets. A lista exata e enxuta só da Fase 4, com o ambiente
+# usado, está em config/requirements-fase4.txt e config/ambiente_fase4.md.
+# No Google Colab não é preciso instalar nada.
 #
 # A Fase 3 não depende desta lista: as Partes 1 e 2 são C++ (ESP32/Wokwi) e
 # Node-RED, e scripts/validar_entrega.py usa somente a biblioteca padrão.
 #
 # Lista unificada para Python 3.12 a partir dos requirements preservados em
-# document/other/fase1/ e document/other/fase2/. Quando as fases divergem, vale
-# a maior versão fixada: ipykernel, matplotlib, numpy, pandas e pillow.
-# Para reproduzir exatamente uma fase, use os arquivos originais do acervo.
+# document/other/fase1/ e document/other/fase2/ e de config/requirements-fase4.txt.
+# Quando as fases divergem, vale a maior versão fixada: ipykernel, matplotlib,
+# numpy, pandas e pillow. Para reproduzir exatamente uma fase, use os arquivos
+# originais do acervo.
+#
+# TensorFlow: no Linux (inclusive WSL2), o extra [and-cuda] instala as bibliotecas
+# da GPU NVIDIA; nos outros sistemas, instala a versão comum (o TensorFlow não usa
+# GPU no Windows nativo desde a 2.11).
 
 anyio==4.15.1
-argon2-cffi==25.1.0
 argon2-cffi-bindings==26.1.0
+argon2-cffi==25.1.0
 arrow==1.4.0
 asttokens==3.0.2
 async-lru==2.3.0
@@ -51,29 +61,31 @@ imageio-ffmpeg==0.6.0
 ipykernel==7.4.0
 ipython==9.17.1
 ipython_pygments_lexers==1.1.1
+ipywidgets==8.1.9
 isoduration==20.11.0
 jedi==0.20.0
 Jinja2==3.1.6
 joblib==1.6.0
 json5==0.15.0
 jsonpointer==3.1.1
-jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
+jsonschema==4.26.0
+jupyter-events==0.12.1
+jupyter-lsp==2.3.1
 jupyter_builder==1.2.3
 jupyter_client==8.10.0
 jupyter_core==5.9.1
-jupyter-events==0.12.1
-jupyter-lsp==2.3.1
 jupyter_server==2.21.1
 jupyter_server_terminals==0.5.4
 jupyterlab==4.6.4
 jupyterlab_pygments==0.3.0
 jupyterlab_server==2.28.1
+keras==3.15.1
 kiwisolver==1.5.1
 lark==1.3.1
 MarkupSafe==3.0.3
-matplotlib==3.11.2
 matplotlib-inline==0.2.2
+matplotlib==3.11.2
 mistune==3.3.4
 narwhals==2.26.0
 nbclient==0.11.0
@@ -81,15 +93,15 @@ nbconvert==7.17.1
 nbformat==5.11.1
 nest-asyncio2==1.7.3
 notebook_shim==0.2.4
-numpy==2.5.3
+numpy==2.5.5
 onnxruntime==1.30.0
 openpyxl==3.1.5
 outcome==1.3.0.post0
 packaging==26.3
-pandas==3.0.6
+pandas==3.1.1
 pandocfilters==1.5.1
 parso==0.8.7
-pillow==12.3.0
+pillow==13.0.0
 pip_system_certs==5.3
 platformdirs==4.11.12
 playwright==1.62.0
@@ -125,6 +137,8 @@ sniffio==1.3.1
 sortedcontainers==2.4.0
 soupsieve==2.9.2
 stack-data==0.6.3
+tensorflow==2.21.0; sys_platform != "linux"
+tensorflow[and-cuda]==2.21.0; sys_platform == "linux"
 terminado==0.18.1
 threadpoolctl==3.7.0
 tinycss2==1.5.1
@@ -132,8 +146,8 @@ tokenizers==0.23.2
 tornado==6.5.10
 tqdm==4.70.1
 traitlets==5.16.1
-trio==0.34.0
 trio-websocket==0.12.2
+trio==0.34.0
 typing_extensions==4.16.0
 tzdata==2026.4
 uri-template==1.3.0
