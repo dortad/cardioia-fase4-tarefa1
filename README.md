@@ -37,7 +37,7 @@ A Fase 4 continua o trabalho das fases anteriores. Na [Fase 1](document/other/fa
 
 Os dados usados são públicos ou simulados, e o protótipo não foi validado para uso clínico.
 
-**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) está concluída: notebook [`src/01_preprocessamento.ipynb`](src/01_preprocessamento.ipynb) e [relatório](document/relatorio_parte1.md). A Parte 2 também: [`src/02_classificacao.ipynb`](src/02_classificacao.ipynb) (CNN do zero e ResNet50), [`src/03_prototipo.ipynb`](src/03_prototipo.ipynb) (protótipo) e [relatório](document/relatorio_parte2.md). Falta a revisão final da documentação.
+**Estado atual:** em desenvolvimento. A Parte 1 (pré-processamento) está concluída: notebook [`src/01_preprocessamento.ipynb`](src/01_preprocessamento.ipynb) e [relatório](document/relatorio_parte1.md). A Parte 2 também: [`src/02_classificacao.ipynb`](src/02_classificacao.ipynb) (CNN do zero e ResNet50), [`src/03_prototipo.ipynb`](src/03_prototipo.ipynb) (protótipo) e [relatório](document/relatorio_parte2.md). Os três notebooks foram testados no Google Colab.
 
 ## 🔗 Links rápidos
 
@@ -54,18 +54,28 @@ A organização segue o [template de repositório da FIAP](https://github.com/ag
 .
 ├── .github/                  integração contínua e modelos de issue
 ├── assets/                   imagens usadas na documentação
-├── config/                   registro de versões e configurações
+├── config/                   ambiente de execução e dependências da Fase 4
 ├── document/                 documento do projeto, enunciado e relatórios
 │   └── other/                acervos preservados das fases 1, 2 e 3
 ├── scripts/                  validação automática da entrega
 ├── src/                      notebooks e código da Fase 4
-├── requirements.txt          dependências Python acumuladas das fases anteriores
+├── requirements.txt          dependências Python acumuladas das fases anteriores (a Fase 4 usa config/requirements-fase4.txt)
 └── README.md                 apresentação e instruções da entrega
 ```
 
 ## 🔧 Como executar o código
 
-As instruções de execução serão adicionadas conforme as partes forem construídas.
+Os três notebooks ficam em [`src/`](src/README.md) e devem ser executados na ordem. Cada um baixa ou gera sozinho o que precisa: o dataset vem do Mendeley Data e os pesos do modelo do protótipo vêm da Release [`modelos-v1`](https://github.com/dortad/cardioia-fase4-tarefa1/releases/tag/modelos-v1).
+
+**No Google Colab** (sem instalar nada): abra o notebook, escolha um ambiente com GPU (*Ambiente de execução → Alterar o tipo*) e use *Executar tudo*. O aviso "Unrecognized runtime 'cardioia'" pode ser ignorado.
+
+| Notebook | Abrir no Colab | Tempo aproximado |
+|---|---|---|
+| Parte 1: pré-processamento | [01_preprocessamento.ipynb](https://colab.research.google.com/github/dortad/cardioia-fase4-tarefa1/blob/main/src/01_preprocessamento.ipynb) | 3 a 8 min |
+| Parte 2: CNN do zero e ResNet50 | [02_classificacao.ipynb](https://colab.research.google.com/github/dortad/cardioia-fase4-tarefa1/blob/main/src/02_classificacao.ipynb) | 10 a 15 min |
+| Protótipo | [03_prototipo.ipynb](https://colab.research.google.com/github/dortad/cardioia-fase4-tarefa1/blob/main/src/03_prototipo.ipynb) | 5 a 8 min |
+
+**Localmente** (execução registrada, WSL2 com GPU NVIDIA): crie um ambiente com Python 3.12, instale as dependências de [`config/requirements-fase4.txt`](config/requirements-fase4.txt) e rode os notebooks em `src/`. O ambiente usado e os testes no Colab estão descritos em [`config/ambiente_fase4.md`](config/ambiente_fase4.md).
 
 A estrutura documental pode ser conferida com Python 3.12, sem instalar dependências:
 
@@ -77,6 +87,9 @@ Essa verificação é executada automaticamente pelo [GitHub Actions](.github/wo
 
 ## 🗃 Histórico de lançamentos
 
+- **1.0.0 — 29/11/2026**
+  - Partes 1 e 2 concluídas: notebooks de pré-processamento, classificação (CNN do zero e ResNet50) e protótipo; relatórios, prints e documento FIAP.
+  - Modelo do protótipo publicado na Release `modelos-v1`; os três notebooks testados no Google Colab.
 - **0.1.0 — 26/11/2026**
   - Estrutura inicial da Fase 4 a partir da entrega da Fase 3, preservada em `document/other/fase3/`.
 

@@ -74,6 +74,8 @@ Este trabalho foi feito para a avaliação da FIAP. Os dados são públicos e an
 | WSL2 (Ubuntu 24.04) com NVIDIA RTX 3060 e Google Colab | execução local com GPU e execução na nuvem |
 | GitHub (repositório e Release) | código, documentação e publicação do modelo treinado |
 
+A execução registrada foi local, em WSL2 com Python 3.12.3, TensorFlow 2.21.0 e Keras 3.15.1. Os três notebooks também foram testados do zero no Google Colab (GPU L4): o pré-processamento e o protótipo reproduziram exatamente os resultados, e a classificação, retreinada, manteve a conclusão (CNN do zero melhor que a ResNet50). Detalhes em [`config/ambiente_fase4.md`](../config/ambiente_fase4.md) e na seção 7 do [relatório da Parte 2](relatorio_parte2.md).
+
 ## 3.2 Pipeline de pré-processamento
 
 Resumo do [relatório da Parte 1](relatorio_parte1.md):

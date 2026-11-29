@@ -1,0 +1,18 @@
+# CardioIA — Fase 4: dependências dos notebooks em src/ (execução local registrada)
+#
+# Ambiente: Python 3.12.3 em WSL2 (Ubuntu 24.04), GPU NVIDIA RTX 3060.
+# No Google Colab não é preciso instalar nada: o ambiente padrão já traz estas bibliotecas
+# (em outras versões; ver config/ambiente_fase4.md).
+#
+# Instalação local:  pip install -r config/requirements-fase4.txt
+# O extra [and-cuda] instala as bibliotecas CUDA/cuDNN para a GPU no Linux.
+
+tensorflow[and-cuda]==2.21.0
+keras==3.15.1
+numpy==2.5.5
+pandas==3.1.1
+pillow==13.0.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+ipykernel==7.4.0
+ipywidgets==8.1.9

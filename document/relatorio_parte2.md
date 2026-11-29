@@ -67,7 +67,22 @@ O print do erro mostra uma limitação importante: um exame de histórico de inf
 
 O modelo usado no protótipo está publicado como anexo da Release [`modelos-v1`](https://github.com/dortad/cardioia-fase4-tarefa1/releases/tag/modelos-v1), fora do histórico do git. O protótipo baixa **só os pesos** (`cnn_do_zero.weights.h5`), confere o SHA-256 e monta a arquitetura pelo próprio código. Assim, roda no Colab com exatamente o modelo destes resultados, mesmo com outra versão do Keras: o arquivo `.keras` completo, gravado pelo Keras 3.15, não abria na versão mais antiga do Colab. As previsões com os pesos recarregados são idênticas às do modelo original. Se o download falhar, o notebook retreina o modelo pelo notebook 02, e então os números podem variar um pouco, por causa do não determinismo da GPU.
 
-## 7. Limitações e próximos passos
+## 7. Ambiente e reprodutibilidade no Colab
+
+**Execução registrada (resultados oficiais deste relatório):** local, em WSL2 (Ubuntu 24.04) com GPU NVIDIA RTX 3060 12 GB, Python 3.12.3, TensorFlow 2.21.0 e Keras 3.15.1. O ambiente completo está em [`config/ambiente_fase4.md`](../config/ambiente_fase4.md).
+
+**Teste no Google Colab (29/11/2026, GPU L4):** os três notebooks rodaram do zero, abertos direto do repositório. O pré-processamento e o protótipo reproduziram exatamente os resultados locais. O notebook de classificação retreinou os modelos, e os números variaram, como é esperado entre GPUs e execuções diferentes:
+
+| | Local (oficial) | Colab |
+|---|---|---|
+| CNN do zero: acurácia | 0,878 | 0,892 |
+| ResNet50: acurácia | 0,838 | 0,797 |
+| ResNet50: F1 macro | 0,645 | 0,689 |
+| ResNet50: recall do infarto | 0/4 | 2/4 |
+
+A conclusão principal se manteve: **a CNN do zero superou a ResNet50** também no Colab. A variação do recall do infarto da ResNet50 (0/4 → 2/4) confirma na prática a ressalva da seção 5: com 4 exemplos, um ou dois acertos mudam o recall em 25 a 50 pontos, e esse número não serve para comparar modelos com segurança.
+
+## 8. Limitações e próximos passos
 
 - Poucos exemplos de infarto e exames de uma única instituição e de um único aparelho. Generalizar exigiria mais dados e de fontes diversas.
 - Validação simples (um único sorteio). Com mais tempo, a validação cruzada daria uma estimativa mais estável, como sugere o Cap. 11 (§4.2).
